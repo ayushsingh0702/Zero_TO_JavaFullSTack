@@ -10,10 +10,10 @@ public class DemoApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(DemoApplication.class, args);
 
-		HelloControl hc = new HelloControl();
-		String sc = hc.Hello();
-
-		System.out.print(sc);
+//		HelloControl hc = new HelloControl();
+//		String sc = hc.Hello();
+//
+//		System.out.print(sc);
 	}
 
 }
